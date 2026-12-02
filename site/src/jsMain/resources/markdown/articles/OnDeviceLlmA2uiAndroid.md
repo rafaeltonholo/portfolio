@@ -23,7 +23,7 @@ tags:
 
 In [part one](/articles/how-a2ui-works), we looked at how [A2UI](https://a2ui.org/) lets a model describe UI as data, and why the format a renderer reads isn't necessarily the format a model should write. Now let's see what happens when the "agent" isn't a big model in the cloud but a small one running on a three-year-old phone.
 
-Spoiler: the smallest model I tried couldn't write valid A2UI at all. So we'll write a tiny compiler in Kotlin that lets models speak a much more compact language instead, and then measure how much that actually helps.
+Spoiler: the smallest model I tried couldn't write valid A2UI JSON at all. So we'll write a tiny compiler in Kotlin that lets models speak a much more compact language instead, and then measure how much that actually helps.
 
 > [!NOTE]
 > Everything here was tested on November 13 and 14, 2026, on a Pixel 7 Pro, with [AndroidX A2UI Compose `1.0.0-alpha02`](https://developer.android.com/jetpack/androidx/releases/a2ui-compose), [LiteRT-LM `0.19.1`](https://github.com/google-ai-edge/LiteRT-LM/releases), Qwen3-0.6B and Gemma 4 E2B. The full sample lives in [`examples/a2ui-packing`](https://github.com/rafaeltonholo/portfolio/tree/main/examples/a2ui-packing). AndroidX A2UI is still in alpha, so expect some details to change.
