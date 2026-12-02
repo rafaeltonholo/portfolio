@@ -28,7 +28,7 @@ Peça pra uma IA te ajudar a arrumar a mala para uma viagem e ela vai te entrega
 
 Agora imagina que a resposta fosse um checklist de verdade, com checkboxes que você consegue interagir, desenhado pelo app com os componentes dele. Ninguém do time criou uma tela de "checklist de viagem" pra isso. O modelo descreveu a UI que queria e o app simplesmente renderizou.
 
-Essa é a ideia por trás da UI generativa, e o [A2UI](https://a2ui.org/) é um protocolo open-source pra isso. Já existe uma documentação boa de como usar o renderer do AndroidX num app, então não vou repetir isso aqui. A ideia é ir um pouco mais a fundo, em duas partes. Nesta primeira, vamos ver como o protocolo funciona de verdade e por que ele tem esse formato. Na parte dois (em breve), vamos ver o que acontece quando o "agente" não é um modelo gigante na nuvem, mas um pequeno rodando num celular de três anos atrás.
+Essa é a ideia por trás da UI generativa, e o [A2UI](https://a2ui.org/) é um protocolo open-source pra isso. Já existe uma documentação boa de como usar o renderer do AndroidX num app, então não vou repetir isso aqui. A ideia é ir um pouco mais a fundo, em duas partes. Nesta primeira, vamos ver como o protocolo funciona de verdade e por que ele tem esse formato. Na [parte dois](/articles/pt-br/a2ui-llm-on-device-no-android), vamos ver o que acontece quando o "agente" não é um modelo gigante na nuvem, mas um pequeno rodando num celular de três anos atrás.
 
 > [!NOTE]
 > Essa parte segue a especificação A2UI v0.9.1, a versão que o [AndroidX A2UI Compose `1.0.0-alpha02`](https://developer.android.com/jetpack/androidx/releases/a2ui-compose) suporta, do jeito que eu li nos dias 13 e 14 de novembro de 2026. O AndroidX A2UI ainda está em alpha, então espere que alguns detalhes mudem. As citações da especificação e da documentação do A2UI, que são em inglês, aparecem aqui em tradução livre.
@@ -194,7 +194,7 @@ Então, da próxima vez que você olhar um payload do A2UI, lembra: ele foi feit
 
 ## E agora?
 
-Na parte dois (em breve), vamos rodar dois modelos num Pixel 7 Pro, ver o menor deles sofrer com o JSON do wire, escrever um compilador Express minúsculo em Kotlin e medir o quanto ele realmente ajuda.
+Na [parte dois](/articles/pt-br/a2ui-llm-on-device-no-android), vamos rodar dois modelos num Pixel 7 Pro, ver o menor deles sofrer com o JSON do wire, escrever um compilador Express minúsculo em Kotlin e medir o quanto ele realmente ajuda.
 
 Valeu demais por ler, e até a próxima!
 
