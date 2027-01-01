@@ -15,7 +15,7 @@ dependencies {
     implementation(libs.plugins.detekt.toPluginCoordinate())
     implementation("dev.detekt:detekt-gradle-plugin:2.0.0-alpha.6")
     implementation("com.varabyte.kobwebx:kobwebx-frontmatter:0.25.1")
-    implementation("com.varabyte.kobwebx.gradle:markdown:0.25.1")
+    implementation("com.varabyte.kobwebx.gradle:markdown:0.26.0")
     implementation("org.commonmark:commonmark:0.31.0")
     testImplementation(kotlin("test"))
 }
